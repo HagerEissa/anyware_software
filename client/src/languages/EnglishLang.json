@@ -1,0 +1,16 @@
+{
+  "welcome_user": "Welcome, Hager",
+  "search": "Search...",
+  "logout_confirm": "Are you sure you want to log out?",
+  "dashboard": "Dashboard",
+  "schedule": "Schedule",
+  "courses": "Courses",
+  "performance": "Performance",
+  "announcement": "Announcements",
+  "quiz": "Quizzes",
+  "exams_time": "EXAMS TIME",
+  "what_due": "What's due",
+  "home_title": "Welcome to Student Portal",
+  "home_desc": "Click below to enter dashboard",
+  "login_btn": "Login"
+}
